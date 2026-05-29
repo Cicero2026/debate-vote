@@ -10,11 +10,13 @@
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",
-    "vite": "latest",
+    "firebase": "latest",
+    "lucide-react": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "firebase": "latest",
-    "lucide-react": "latest"
+    "vite": "latest"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "@rolldown/plugin-babel": "^0.2.3"
+  }
 }
